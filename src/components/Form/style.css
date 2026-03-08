@@ -1,0 +1,56 @@
+.dh-form {
+    --dh-form-label-font-size: var(--dh-font-size-base);
+    --dh-form-content-font-size: var(--dh-font-size-base);
+  }
+  .dh-form-item {
+    display: flex;
+    margin-bottom: 18px;
+    .dh-form-item__label {
+      width: 150px;
+      height: 32px;
+      line-height: 32px;
+      padding: 0 12px 0 0;
+      box-sizing: border-box;
+      display: inline-flex;
+      justify-content: flex-end;
+      font-size: var(--dh-form-label-font-size);
+      color: var(--dh-text-color-regular);
+    }
+    .dh-form-item__content {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      flex: 1;
+      line-height: 32px;
+      font-size: var(--dh-form-content-font-size);
+      min-width: 0;
+      position: relative;
+    }
+    .dh-form-item__error-msg {
+      position: absolute;
+      top: 100%;
+      left: 0;
+      padding-top: 2px;
+      color: var(--dh-color-danger);
+      font-size: 12px;
+      line-height: 1;
+    }
+  }
+  
+  .dh-form-item.is-error .dh-input__wrapper {
+    box-shadow: 0 0 0 1px var(--dh-color-danger) inset;
+  }
+  .dh-form-item.is-success .dh-input__wrapper {
+    box-shadow: 0 0 0 1px var(--dh-color-success) inset;
+  }
+  .dh-form-item.is-required > .dh-form-item__label::before {
+    content: "*";
+    color: var(--dh-color-danger);
+    margin-right: 4px;
+  }
+  
+  
+  
+  
+  
+  

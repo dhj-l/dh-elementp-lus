@@ -1,0 +1,86 @@
+{
+  "name": "@denghongjun/dh-element-plus",
+  "version": "1.0.2",
+  "description": "Vue3组件库",
+  "keywords": [
+    "vue3",
+    "UI",
+    "components"
+  ],
+  "author": "dh",
+  "license":"MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://gitee.com/DhjOring/dh-element-plus.git"
+  },
+  "type": "module",
+  "files": [
+    "dist"
+  ],
+  "sideEffects":["dist/style.css"],
+  "main": "./dist/umd/dh-element.umd.cjs",
+  "module": "./dist/es/dh-element.js",
+  "types": "./dist/types/index.d.ts",
+  "exports": {
+    ".": {
+      "import": "./dist/es/dh-element.js",
+      "require": "./dist/umd/dh-element.umd.cjs",
+      "types": "./dist/types/index.d.ts"
+    },
+    "./dist/":{
+      "import":"./dist/",
+      "require":"./dist/"
+    }
+  },
+  "scripts": {
+    "dev": "vite",
+    "build": "npm run build-only && npm run move-style",
+    "build-umd": "vite build --config vite.umd.config.ts",
+    "build-es": "vite build --config vite.es.config.ts",
+    "preview": "vite preview",
+    "build-only": "run-p type-check build-es build-umd",
+    "type-check": "vue-tsc --build --force",
+    "lint": "eslint . --ext .vue,.js,.jsx,.cjs,.mjs,.ts,.tsx,.cts,.mts --fix --ignore-path .gitignore",
+    "docs:dev": "vitepress dev docs",
+    "docs:build": "vitepress build docs",
+    "docs:preview": "vitepress preview docs",
+    "move-style":"move-file dist/es/style.css dist/style.css",
+    "prepublishOnly": "npm run build"
+  },
+  "dependencies": {
+    "@fortawesome/fontawesome-svg-core": "^6.5.1",
+    "@fortawesome/free-solid-svg-icons": "^6.5.1",
+    "@fortawesome/vue-fontawesome": "^3.0.5",
+    "@popperjs/core": "^2.11.8",
+    "async-validator": "^4.2.5",
+    "lodash-es": "^4.17.21",
+    "postcss-each": "^1.1.0",
+    "postcss-nested": "^6.0.1"
+  },
+  "peerDependencies": {
+    "vue": "^3.3.11"
+  },
+  "devDependencies": {
+    "@rushstack/eslint-patch": "^1.3.3",
+    "@tsconfig/node18": "^18.2.2",
+    "@types/lodash-es": "^4.17.12",
+    "@types/node": "^18.19.3",
+    "@vitejs/plugin-vue": "^4.5.2",
+    "@vitejs/plugin-vue-jsx": "^3.1.0",
+    "@vitepress-demo-preview/component": "^2.3.2",
+    "@vitepress-demo-preview/plugin": "^1.2.2",
+    "@vue/eslint-config-typescript": "^12.0.0",
+    "@vue/tsconfig": "^0.5.0",
+    "eslint": "^8.49.0",
+    "eslint-plugin-vue": "^9.17.0",
+    "move-file-cli": "^3.0.0",
+    "npm-run-all2": "^6.1.1",
+    "typescript": "~5.3.0",
+    "vite": "^5.0.10",
+    "vite-plugin-dts": "^3.9.1",
+    "vitepress": "1.0.0-rc.40",
+    "vitest": "^1.2.2",
+    "vue-tsc": "^1.8.25",
+    "vue": "^3.3.11"
+  }
+}

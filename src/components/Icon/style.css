@@ -1,0 +1,25 @@
+.dh-icon {
+    --dh-icon-color:inherit;
+    display: inline-flex;
+    justify-content: center;
+    align-items: center;
+    position: relative;
+    fill: currentColor;
+    color: var(--dh-icon-color);
+    font-size: inherit;
+}
+.dh-icon--primary{
+    --dh-icon-color:var( --dh-color-primary)
+}
+.dh-icon--success{
+    --dh-icon-color:var(--dh-color-success)
+}
+.dh-icon--danger{
+    --dh-icon-color:var(--dh-color-danger)
+}
+.dh-icon--info{
+    --dh-icon-color:var(--dh-color-info)
+}
+.dh-icon--warning{
+    --dh-icon-color:var(--dh-color-warning)
+}

@@ -1,0 +1,64 @@
+.dh-collapse {
+    --dh-collapse-border-color: var(--dh-border-color-light);
+    --dh-collapse-header-height: 48px;
+    --dh-collapse-header-bg-color: var(--dh-fill-color-blank);
+    --dh-collapse-header-text-color: var(--dh-text-color-primary);
+    --dh-collapse-header-font-size: 13px;
+    --dh-collapse-content-bg-color: var(--dh-fill-color-blank);
+    --dh-collapse-content-font-size: 13px;
+    --dh-collapse-content-text-color: var(--dh-text-color-primary);
+    --dh-collapse-disabled-text-color: var(--dh-disabled-text-color);
+    --dh-collapse-disabled-border-color: var(--dh-border-color-lighter);
+    border-top: 1px solid var(--dh-collapse-border-color);
+    border-bottom: 1px solid var(--dh-collapse-border-color);
+  }
+  .dh-collapse-item__header {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    height: var(--dh-collapse-header-height);
+    line-height: var(--dh-collapse-header-height);
+    background-color: var(--dh-collapse-header-bg-color);
+    color: var(--dh-collapse-header-text-color);
+    cursor: pointer;
+    font-size: var(--dh-collapse-header-font-size);
+    font-weight: 500;
+    transition: border-bottom-color var(--dh-transition-duration);
+    outline: none;
+    border-bottom: 1px solid var(--dh-collapse-border-color);
+    &.is-disabled {
+      color: var(--dh-collapse-disabled-text-color);
+      cursor: not-allowed;
+      background-image: none;
+    }
+    &.is-active {
+      border-bottom-color: transparent;
+      .header-angle {
+        transform: rotate(90deg);
+      }
+    }
+    .header-angle {
+      transition: transform var(--dh-transition-duration);
+    }
+  }
+  .dh-collapse-item__content {
+    will-change: height;
+    background-color: var(--dh-collapse-content-bg-color);
+    overflow: hidden;
+    box-sizing: border-box;
+    font-size: var(--dh-collapse-content-font-size);
+    color: var(--dh-collapse-content-text-color);
+    border-bottom: 1px solid var(--dh-collapse-border-color);
+    padding-bottom: 25px;
+  }
+  .slide-enter-active, .slide-leave-active {
+    transition: height var(--dh-transition-duration);
+  }
+
+
+  .slider-enter-active, .slider-leave-active {
+    transition: height .4s ease-in-out;
+  }
+
+  
+  

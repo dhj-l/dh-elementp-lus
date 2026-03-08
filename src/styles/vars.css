@@ -1,0 +1,99 @@
+:root {
+    --dh-color-white: #ffffff;
+    --dh-color-black: #000000;
+    --dh-color-primary: #409eff;
+    --dh-color-primary-light-3: #79bbff;
+    --dh-color-primary-light-5: #a0cfff;
+    --dh-color-primary-light-7: #c6e2ff;
+    --dh-color-primary-light-8: #d9ecff;
+    --dh-color-primary-light-9: #ecf5ff;
+    --dh-color-primary-dark-2: #337ecc;
+    --dh-color-success: #67c23a;
+    --dh-color-success-light-3: #95d475;
+    --dh-color-success-light-5: #b3e19d;
+    --dh-color-success-light-7: #d1edc4;
+    --dh-color-success-light-8: #e1f3d8;
+    --dh-color-success-light-9: #f0f9eb;
+    --dh-color-success-dark-2: #529b2e;
+    --dh-color-warning: #e6a23c;
+    --dh-color-warning-light-3: #eebe77;
+    --dh-color-warning-light-5: #f3d19e;
+    --dh-color-warning-light-7: #f8e3c5;
+    --dh-color-warning-light-8: #faecd8;
+    --dh-color-warning-light-9: #fdf6ec;
+    --dh-color-warning-dark-2: #b88230;
+    --dh-color-danger: #f56c6c;
+    --dh-color-danger-light-3: #f89898;
+    --dh-color-danger-light-5: #fab6b6;
+    --dh-color-danger-light-7: #fcd3d3;
+    --dh-color-danger-light-8: #fde2e2;
+    --dh-color-danger-light-9: #fef0f0;
+    --dh-color-danger-dark-2: #c45656;
+    --dh-color-error: #f56c6c;
+    --dh-color-error-light-3: #f89898;
+    --dh-color-error-light-5: #fab6b6;
+    --dh-color-error-light-7: #fcd3d3;
+    --dh-color-error-light-8: #fde2e2;
+    --dh-color-error-light-9: #fef0f0;
+    --dh-color-error-dark-2: #c45656;
+    --dh-color-info: #909399;
+    --dh-color-info-light-3: #b1b3b8;
+    --dh-color-info-light-5: #c8c9cc;
+    --dh-color-info-light-7: #dedfe0;
+    --dh-color-info-light-8: #e9e9eb;
+    --dh-color-info-light-9: #f4f4f5;
+    --dh-color-info-dark-2: #73767a;
+
+
+
+    --dh-bg-color: #ffffff;
+  --dh-bg-color-page: #f2f3f5;
+  --dh-bg-color-overlay: #ffffff;
+  --dh-text-color-primary: #303133;
+  --dh-text-color-regular: #606266;
+  --dh-text-color-secondary: #909399;
+  --dh-text-color-placeholder: #a8abb2;
+  --dh-text-color-disabled: #c0c4cc;
+  --dh-border-color: #dcdfe6;
+  --dh-border-color-light: #e4e7ed;
+  --dh-border-color-lighter: #ebeef5;
+  --dh-border-color-extra-light: #f2f6fc;
+  --dh-border-color-dark: #d4d7de;
+  --dh-border-color-darker: #cdd0d6;
+  --dh-fill-color: #f0f2f5;
+  --dh-fill-color-light: #f5f7fa;
+  --dh-fill-color-lighter: #fafafa;
+  --dh-fill-color-extra-light: #fafcff;
+  --dh-fill-color-dark: #ebedf0;
+  --dh-fill-color-darker: #e6e8eb;
+  --dh-fill-color-blank: #ffffff;
+
+  /* border */
+  --dh-border-width: 1px;
+  --dh-border-style: solid;
+  --dh-border-color-hover: var(--dh-text-color-disabled);
+  --dh-border: var(--dh-border-width) var(--dh-border-style) var(--dh-border-color);
+  --dh-border-radius-base: 4px;
+  --dh-border-radius-small: 2px;
+  --dh-border-radius-round: 20px;
+  --dh-border-radius-circle: 100%;
+
+  /*font*/
+  --dh-font-size-extra-large: 20px;
+  --dh-font-size-large: 18px;
+  --dh-font-size-medium: 16px;
+  --dh-font-size-base: 14px;
+  --dh-font-size-small: 13px;
+  --dh-font-size-extra-small: 12px;
+  --dh-font-family: "Helvetica Neue", Helvetica, "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", "\5fae\8f6f\96c5\9ed1", Arial, sans-serif;
+  --dh-font-weight-primary: 500;
+
+  /*disabled*/
+  --dh-disabled-bg-color: var(--dh-fill-color-light);
+  --dh-disabled-text-color: var(--dh-text-color-placeholder);
+  --dh-disabled-border-color: var(--dh-border-color-light);
+  
+  /*animation*/
+  --dh-transition-duration: .3s;
+  --dh-transition-duration-fast: .2s;
+}
